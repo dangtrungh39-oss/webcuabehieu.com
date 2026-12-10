@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chữ chạy ngang màn hình</title>
+  <style>
+    body {
+      background-color: #0f172a;
+      color: #38bdf8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px 0;
+      overflow-x: hidden; /* Ẩn thanh cuộn ngang khi chữ chạy ra ngoài mép */
+    }
+
+    .marquee-box {
+      width: 100%;
+      overflow: hidden;
+      background-color: #1e293b;
+      padding: 16px 0;
+      border-top: 2px solid #38bdf8;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    .marquee-text {
+      display: inline-block;
+      white-space: nowrap;
+      font-size: 28px;
+      font-weight: bold;
+      padding-left: 100%;
+      animation: chay-ngang 10s linear infinite; /* Chạy trong 10s, lặp vô hạn */
+    }
+
+    .marquee-text:hover {
+      animation-play-state: paused; /* Rê chuột vào thì chữ tạm dừng để dễ đọc */
+    }
+
+    @keyframes chay-ngang {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-150%);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="marquee-box">
+    <div class="marquee-text">Chào mừng bạn đến với trang web của Trung Hiếu!</div>
+  </div>
+</body>
+</html>
